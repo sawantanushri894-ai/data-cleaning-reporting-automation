@@ -1,0 +1,9 @@
+Order_ID,Client_Name,Contact_Person,Dept_Region,Revenue,Cost,Payment_Status
+101,  acme corp (priority) ,  rahul sharma  ,Sales_North,50000,32000,Paid
+102,BETA TRADERS (VIP),PRIYA NAIR ,Sales_West,75000,48000,
+101,  acme corp (priority) ,  rahul sharma  ,Sales_North,50000,32000,Paid
+103,gamma logistics,ananya desai ,Operations_South,40000,45000,Pending
+104,Delta Solutions (New), rohan patel,Finance_East,abc,20000,Paid
+105,  omega retail ,NEHA KULKARNI  ,Sales_North,0,15000,
+106,Sigma Services,vikram joshi,Operations_West,90000,60000,Paid
+107,  epsilon tech (trial) ,  siddharth menon ,Finance_South,65000,,Pending

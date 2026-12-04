@@ -1,0 +1,8 @@
+Order_ID,Client_Name,Contact_Person,Revenue,Cost,Payment_Status,Department,Region,Profit,Profit_Margin_Pct
+101,Acme Corp,Rahul Sharma,50000.0,32000.0,Paid,Sales,North,18000.0,36.0
+102,Beta Traders,Priya Nair,75000.0,48000.0,Unknown,Sales,West,27000.0,36.0
+103,Gamma Logistics,Ananya Desai,40000.0,45000.0,Pending,Operations,South,-5000.0,-12.5
+104,Delta Solutions,Rohan Patel,0.0,20000.0,Paid,Finance,East,-20000.0,0.0
+105,Omega Retail,Neha Kulkarni,0.0,15000.0,Unknown,Sales,North,-15000.0,0.0
+106,Sigma Services,Vikram Joshi,90000.0,60000.0,Paid,Operations,West,30000.0,33.33
+107,Epsilon Tech,Siddharth Menon,65000.0,0.0,Pending,Finance,South,65000.0,100.0

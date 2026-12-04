@@ -1,0 +1,17 @@
+AUTOMATED DATA CLEANING & REPORTING SUMMARY
+=============================================
+Initial rows:           8
+Duplicates removed:     1
+Final clean rows:       7
+Revenue NaN -> 0.0:     1
+Cost NaN -> 0.0:        1
+Total Revenue:          320000.0
+Total Cost:             220000.0
+Total Profit:           100000.0
+
+DEPARTMENT BREAKDOWN
+---------------------------------------------
+Department  Revenue  Profit
+   Finance  65000.0 45000.0
+Operations 130000.0 25000.0
+     Sales 125000.0 30000.0
